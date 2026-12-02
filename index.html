@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nour Digital Agency | We Build Your Digital Future</title>
+  <meta name="description" content="Nour Digital Agency: web design, software development, IT services and digital solutions in Jigjiga, Ethiopia.">
+  <meta name="theme-color" content="#073B38">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" aria-label="Nour Digital Agency home">
+        <img src="assets/logo/logo.svg" alt="Nour Digital Agency logo" width="170" height="45">
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="lang-btn">EN</button>
+        <button type="button" data-lang="so" class="lang-btn">SO</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <p class="eyebrow" data-i18n="test.eyebrow">Stage 1 test page</p>
+    <h1 data-i18n="brand.tagline">We Build Your Digital Future.</h1>
+    <p class="lead" data-i18n="test.intro">If you can see the logo, the brand colors and the language buttons work, Stage 1 is set up correctly.</p>
+
+    <div class="btn-row">
+      <a class="btn btn-gold" href="contact.html" data-i18n="btn.quote">Get a Quote</a>
+      <a class="btn btn-outline" href="#" data-wa="general" data-i18n="btn.whatsapp">Chat on WhatsApp</a>
+    </div>
+
+    <h2 data-i18n="test.palette">Brand colors</h2>
+    <div class="swatches">
+      <div class="swatch" style="background:#073B38;color:#fff">#073B38</div>
+      <div class="swatch" style="background:#F5BD45;color:#073B38">#F5BD45</div>
+      <div class="swatch" style="background:#FFFFFF;color:#073B38;border:1px solid #d5dcda">#FFFFFF</div>
+      <div class="swatch" style="background:#F1F4F3;color:#073B38">#F1F4F3</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Nour Digital Agency. <span data-i18n="brand.tagline">We Build Your Digital Future.</span></p>
+    </div>
+  </footer>
+
+  <script src="js/language.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
